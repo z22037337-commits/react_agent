@@ -1,0 +1,3 @@
+{"private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},
+"dependencies":{"next":"^14","react":"^18","react-dom":"^18","@voltagent/core":"latest","@voltagent/vercel-ai":"latest","@ai-sdk/google":"latest"},
+"devDependencies":{"@types/react":"^18","typescript":"^5","tailwindcss":"^3"}}
